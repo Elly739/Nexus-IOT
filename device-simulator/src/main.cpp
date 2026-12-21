@@ -1,4 +1,5 @@
 #include <mqtt/async_client.h>
+#include <mqtt/will_options.h>
 #include <algorithm>
 #include <chrono>
 #include <cstdlib>
@@ -68,7 +69,9 @@ int main(int argc, char** argv) {
     DeviceCallback callback(client); callback.devices = &devices; client.set_callback(callback);
     mqtt::connect_options options; options.set_clean_session(false);
     options.set_automatic_reconnect(true);
-    options.set_will("nexus/simulator/status", "{\"status\":\"offline\"}", 1, true);
+    const std::string offline_payload = "{\"status\":\"offline\"}";
+    mqtt::will_options will("nexus/simulator/status", offline_payload, 1, true);
+    options.set_will(will);
     client.connect(options)->wait();
     client.publish("nexus/simulator/status", "{\"status\":\"online\"}", 1, true);
     client.subscribe("nexus/devices/+/command", 1)->wait();
