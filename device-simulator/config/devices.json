@@ -1,0 +1,8 @@
+[
+  {"device_id":"temp_living_001","device_type":"temperature_sensor","room":"living_room"},
+  {"device_id":"humidity_bedroom_001","device_type":"humidity_sensor","room":"bedroom"},
+  {"device_id":"motion_entrance_001","device_type":"motion_sensor","room":"entrance"},
+  {"device_id":"light_living_001","device_type":"smart_light","room":"living_room"},
+  {"device_id":"fan_bedroom_001","device_type":"smart_fan","room":"bedroom"},
+  {"device_id":"lock_entrance_001","device_type":"smart_lock","room":"entrance"}
+]

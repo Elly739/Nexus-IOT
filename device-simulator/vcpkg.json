@@ -1,0 +1,7 @@
+{
+  "name": "nexus-device-simulator",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "paho-mqttpp3"
+  ]
+}
