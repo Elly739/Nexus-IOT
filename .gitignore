@@ -1,9 +1,10 @@
 build/
 **/vcpkg_installed/
+.npm-cache/
 frontend/node_modules/
+**/__pycache__/
 frontend/dist/
 backend/.venv/
-backend/__pycache__/
 backend/*.db
 *.log
 .env
