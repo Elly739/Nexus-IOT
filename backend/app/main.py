@@ -2,7 +2,6 @@ import asyncio
 import json
 import os
 import sqlite3
-import sys
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from pathlib import Path
@@ -11,10 +10,6 @@ import aiomqtt
 from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
-
-# aiomqtt needs an event loop with add_reader support on Windows.
-if sys.platform == "win32":
-    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
 ROOT = Path(__file__).resolve().parents[1]
 DB = Path(os.getenv("NEXUS_DB", ROOT / "nexus.db"))

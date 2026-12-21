@@ -61,7 +61,7 @@ Start the Python backend in another terminal:
 py -3.12 -m venv backend/.venv
 backend/.venv/Scripts/Activate.ps1
 python -m pip install -r backend/requirements.txt
-python -m uvicorn app.main:app --reload --app-dir backend
+python backend/run.py
 ```
 
 Start the frontend in a fourth terminal:
