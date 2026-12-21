@@ -6,5 +6,7 @@ frontend/node_modules/
 frontend/dist/
 backend/.venv/
 backend/*.db
+backend/*.db-journal
+*.tsbuildinfo
 *.log
 .env
